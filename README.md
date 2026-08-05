@@ -8,7 +8,7 @@ Open it and it works.
 
 ## Use it
 
-Open `[dic-bag-visualizer.html](https://nathan-tagg.github.io/disc-bag-visualizer/disc-bag-visualizer.html)` in a browser. That's it.
+Open `https://nathan-tagg.github.io/disc-bag-visualizer/disc-bag-visualizer.html` in a browser. That's it.
 
 Your bags live in the browser's `localStorage`, on your device — nothing is uploaded
 anywhere. Import and export are manual, via JSON or a QR code.
